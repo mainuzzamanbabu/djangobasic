@@ -1,8 +1,10 @@
 <h1>CLass List</h1>
-
+<a href="{% url 'student_create' %}">Create New Student</a>
 <ul>
     {% for student in students %}
-        <li>{{ student.name }}</li>
-        <LI>{{ student.score }}</LI>
+    <li>
+        <a href="{% url 'student_detail' student.pk %}">{{ student.name }}</a>
+    </li>
+
     {% endfor %}
 </ul>
